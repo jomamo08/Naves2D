@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 44221684cd46cc3448e2a196a3689a0e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - EnemyPrefab: {fileID: 8646948458413991007, guid: e370ad3c45f9a96408f421fb72ba2c35, type: 3}
+  - gameOverText: {instanceID: 0}
+  - restartText: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
